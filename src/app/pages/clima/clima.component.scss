@@ -1,0 +1,79 @@
+:host {
+    position: fixed;
+    inset: 0;
+    display: block;
+    background: url('https://picsum.photos/1920/1080') no-repeat center/cover;
+
+
+    .clima-container {
+        position: relative;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 24px;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        
+        .city {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #000;
+            text-align: center;
+        }
+
+        .card {
+            width: 100%;
+            max-width: 420px;
+
+            border-radius: 16px;
+            padding: 32px;
+            text-align: center;
+
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(5px) saturate(120%);
+        }
+        
+        button {
+                margin-top: 35px;
+                width: 150px;
+                background: rgba(0,0,0,0.8);
+                color: #ffffff;
+                font-weight: 600;
+                cursor: pointer;
+                padding: 12px;
+                border-radius: 8px;
+                border: none;
+                background: linear-gradient(150deg, #f9ed69, #f08a5d);
+        }    
+
+        .temp{
+          font-size: 3.25rem;
+          font-weight: 700;
+          margin: 4px 0 8px;
+          color: #ffffff;
+          line-height: 1;
+          text-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+        }
+
+        .img-titulo{
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          gap: 8px;
+          margin: 8px 0 16px;
+
+
+          .desc{
+            margin: 0;
+            color: rgb(255, 255, 255, 0.9);
+            font-weight: 500;
+          }
+
+          .icon {
+            width: 152px;
+            height: 152px;
+          }
+
+        }
+
+      }
+    }
